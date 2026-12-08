@@ -44,3 +44,7 @@ flowchart LR
    ```bash
    cd client && npm install && npm run dev
    ```
+
+## Screenshots
+
+See [UI Screenshots](docs/SCREENSHOTS.md).
